@@ -1,0 +1,17 @@
+# requirements.txt
+# List of libraries required to run the Lite-Stock-Return-Analyzer project.
+
+# Data Handling and Numerics
+numpy
+pandas
+yfinance
+
+# Machine Learning and Modeling
+scikit-learn
+joblib
+
+# Visualization
+matplotlib
+
+# Optional: To ensure beautiful Markdown table printing in the analysis.py
+tabulate

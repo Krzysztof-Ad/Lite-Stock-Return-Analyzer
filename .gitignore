@@ -1,0 +1,17 @@
+# File: .gitignore
+
+# 1. MODELLING ARCTIFACTS
+*.pkl
+*.joblib
+*.npz
+
+# 2. VENV FOLDERS
+venv/
+.venv/
+env/
+
+# 3. SYSTEM FILES AND IDE
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
